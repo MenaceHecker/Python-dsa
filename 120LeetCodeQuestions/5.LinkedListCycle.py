@@ -20,7 +20,7 @@ class Solution:
                 return True
         return False
 
-## Implementation with set approach
+## Implementation with the set approach
 class ListNode:
     def __init__(self, x):
         self.val = x
@@ -28,7 +28,7 @@ class ListNode:
 
 class Solution:
     def hasCycle(self, head: Optional[ListNode]) -> bool:
-        new_Node = ListNode
+        new_Node = ListNode(0)  # Create a dummy node
         current = head
         a = set()
         if current is None:
