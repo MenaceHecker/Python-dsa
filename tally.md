@@ -14,3 +14,11 @@
 14. Number of Ways to Split Array : ❌
 15. Sliding Window Maximum : ❌
 16. Permutation in String: ❌
+17. Repeated DNA Sequences : 
+18. Longest Substring Without Repeating Characters : ❌
+19. Minimum Window Substring : ❌
+20. Minimum Size Subarray Sum : ❌
+21. Fruit Into Baskets : ❌
+22. Missing Number : ❌
+23. Find All Numbers Disappeared in an Array : ❌
+24. First Missing Positive : ❌
