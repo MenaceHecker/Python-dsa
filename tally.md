@@ -21,4 +21,4 @@
 21. Fruit Into Baskets : ❌
 22. Missing Number : ❌
 23. Find All Numbers Disappeared in an Array : ❌
-24. First Missing Positive : ❌
+24. First Missing Positive : ✅ Implemented using in-place cyclic placement / index hashing (O(n) time, O(1) auxiliary space)
