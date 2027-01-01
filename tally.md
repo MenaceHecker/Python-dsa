@@ -19,6 +19,6 @@
 19. Minimum Window Substring : ❌
 20. Minimum Size Subarray Sum : ❌
 21. Fruit Into Baskets : ❌
-22. Missing Number : ❌
+22. Missing Number : ✅ Implemented using set
 23. Find All Numbers Disappeared in an Array : ✅Implemented using set
 24. First Missing Positive : ✅ Implemented using in-place cyclic placement / index hashing (O(n) time, O(1) auxiliary space)
